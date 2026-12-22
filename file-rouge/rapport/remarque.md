@@ -1,0 +1,1 @@
+Point vérifié le 22/12/2026 : aucun bloc « objectif de formation » n'apparaît dans le rapport ou la présentation. Le contenu actuel présente les objectifs du projet, qui sont distincts.

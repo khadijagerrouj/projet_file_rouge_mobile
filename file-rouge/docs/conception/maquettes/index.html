@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WORKORA — Trouver un espace de travail</title>
+  <style>
+    :root { --navy:#183a43; --teal:#0f4c5c; --coral:#b84a27; --cream:#fbf9f6; }
+    body { margin: 0; font-family: Arial, sans-serif; background: var(--cream); color: var(--navy); }
+    header { padding: 24px 5%; background: var(--teal); color: white; display:flex; justify-content:space-between; }
+    main { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+    .hero { padding: 48px; border-radius: 16px; background: linear-gradient(135deg, var(--teal), var(--coral)); color: white; }
+    .search { display:grid; grid-template-columns:2fr 1fr 1fr auto; gap:10px; margin-top:24px; }
+    .search input, .search select, .search button { border:0; border-radius:8px; padding:14px; }
+    .search button { background:#183a43; color:white; font-weight:bold; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 24px; }
+    .card { padding: 20px; border: 1px solid #e8dfd1; border-radius: 12px; background: white; }
+    .price { color:var(--coral); font-weight:bold; }
+  </style>
+</head>
+<body>
+  <header><strong>WORKORA</strong><nav>Espaces · Mes réservations · Connexion</nav></header>
+  <main>
+    <section class="hero">
+      <h1>Trouvez votre prochain espace de travail</h1>
+      <p>Recherchez, comparez et réservez en quelques clics.</p>
+      <div class="search">
+        <input aria-label="Ville ou adresse" placeholder="Ville, quartier ou adresse">
+        <select aria-label="Type d'espace"><option>Type d'espace</option><option>Bureau privé</option><option>Coworking</option><option>Salle de réunion</option></select>
+        <input type="date" aria-label="Date">
+        <button>Rechercher</button>
+      </div>
+    </section>
+    <section class="grid">
+      <article class="card"><h2>Bureau privé</h2><p>Un espace calme et entièrement équipé.</p><p class="price">À partir de 180 MAD/jour</p></article>
+      <article class="card"><h2>Espaces de coworking</h2><p>Travaillez dans un environnement partagé.</p><p class="price">À partir de 60 MAD/jour</p></article>
+      <article class="card"><h2>Salle de réunion</h2><p>Réservez selon la capacité et les équipements.</p><p class="price">À partir de 250 MAD/h</p></article>
+      <article class="card"><h2>Mes réservations</h2><p>Consultez vos réservations à venir et passées.</p></article>
+    </section>
+  </main>
+</body>
+</html>
